@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bus Routes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body onload="loadRoutes()">
+
+<header>
+<img src="https://share.google/0qFd5tTT5c9vAOejF">
+<img src="https://share.google/MsNle75zSKf8z9WBK">
+<h2>City Bus Routes & Timings</h2>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="routes.html">Bus Routes</a>
+<a href="inclusivity.html">Inclusivity</a>
+<a href="gallery.html">Gallery</a>
+</nav>
+
+<section>
+<h2>Search Routes</h2>
+<input placeholder="Search by area" onkeyup="loadRoutes(this.value)">
+<table>
+<tr>
+<th>Route No</th><th>Route</th><th>Peak</th><th>Non-Peak</th>
+</tr>
+<tbody id="routeTable"></tbody>
+</table>
+</section>
+
+<footer>
+Route information shown for demonstration
+</footer>
+
+</body>
+</html>
